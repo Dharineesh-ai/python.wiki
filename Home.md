@@ -1,4 +1,4 @@
-# Steps involved in running this project is mentioned below.
+# Steps involved in running this project(Time taken avg-20 mins):
 
 Python version : 3.12
 
