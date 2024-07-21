@@ -1,5 +1,11 @@
 # Steps involved in running this project is mentioned below.
 
+Python version : 3.12
+
+VS code version : 1.91.1
+
+Package installed : PyQt5
+
 ## Step 1: 
 Install Visual studio code.
 ![Screenshot (103)](https://github.com/user-attachments/assets/c4bd3fb2-9959-45a9-924d-63c5f6ea0786)
