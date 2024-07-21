@@ -20,7 +20,7 @@ Accept all and agree the conditions.
 
 ![Screenshot (105)](https://github.com/user-attachments/assets/5466efeb-b153-4e70-ab29-d8799d10bf17)
 
-## Step 2: Install Python.
+## Step 2: Python
 
 
 ![Screenshot (104)](https://github.com/user-attachments/assets/ccdad9ce-cb5a-40d5-8cdf-1240bc3666be)
@@ -101,7 +101,7 @@ Now check whether its working or not,if it works install your package (pyQt)
 
 ![Screenshot (120)](https://github.com/user-attachments/assets/6ecb48cf-656c-4d2e-9cd2-cb5c3414e76e)
 
-## Step 4: Run
+## Step 4: Run view.py
 Run your program
 
 python file_name.py
