@@ -101,10 +101,20 @@ Now check whether its working or not,if it works install your package (pyQt)
 
 ![Screenshot (120)](https://github.com/user-attachments/assets/6ecb48cf-656c-4d2e-9cd2-cb5c3414e76e)
 
-## Step 4: Run view.py
-Run your program
+## Step 4: Run program
+Create an Folder to save these program from github you can get the code by cloning the repo to your folder...
 
-python file_name.py
+![Screenshot (123)](https://github.com/user-attachments/assets/e5350df6-d6a8-44be-82ef-a6cd71d046fe)
+
+First copy the url to clone by clicking the code button in the git page then move to vscode, Open new window by click ctrl+shift+N
+
+![Screenshot (122)](https://github.com/user-attachments/assets/92a8b3cb-df02-45e4-ba8a-a2b669ec77b0)
+
+There you can see clone git repository and click it then paste the url and then select your folder as the destination so within few mintues the complete code will be move into your folder
+
+click ctrl+shift+` to open an new terminal and use this command to run the program
+
+python view.py
 
 ![image](https://github.com/user-attachments/assets/08579432-3467-4cc9-a2f3-8dcb42b60a68)
 
